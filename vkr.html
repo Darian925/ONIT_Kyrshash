@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Выпускные квалификационные работы</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="sidebar">
+  <h2>О кафедре</h2>
+  <a href="index.html">Общие сведения</a>
+  <a href="staff.html">Преподаватели и сотрудники</a>
+  <a href="history.html">История кафедры</a>
+  <a href="equipment.html">Техническое оснащение</a>
+  <h2>Учебная деятельность</h2>
+  <a href="calendar.html">Календарно-учебный график</a>
+  <a href="schedule.html">Расписание преподавателей</a>
+  <a href="plans.html">Учебные планы</a>
+  <a href="vkr.html" class="active">ВКР</a>
+  <a href="practice.html">Практики</a>
+  <a href="labs.html">Курсовые и лаб. работы</a>
+</nav>
+
+<main class="main">
+  <div class="header">
+    <h1>Выпускные квалификационные работы</h1>
+    <span class="badge">2026/27</span>
+  </div>
+
+  <div class="card">
+    <div class="card-title">Порядок выполнения ВКР</div>
+    <p>Выпускная квалификационная работа выполняется на завершающем курсе и оформляется в соответствии с методическими указаниями кафедры.</p>
+  </div>
+
+  <!-- Путь к защите-->
+  <div class="card">
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 10px;">
+      <div class="card-title" style="margin-bottom: 0;">Путь к защите (2026/27)</div>
+      <div style="display: flex; gap: 8px;">
+        <button class="btn" style="padding: 6px 16px; font-size: 0.85rem;">Бакалавриат</button>
+        <button class="btn btn-outline" style="padding: 6px 16px; font-size: 0.85rem;">Магистратура</button>
+      </div>
+    </div>
+    <p style="color:var(--text-m); font-size:0.9rem; margin-bottom: 16px;">Бакалавриат, 4 курс · ИДБ-23 · выпуск 2027</p>
+    
+    <div class="timeline-vertical">
+      <div class="tl-item">
+        <div class="tl-title">Выбор руководителя и темы</div>
+        <div class="tl-desc">Тему согласуют с руководителем; кафедра готовит проект приказа.</div>
+      </div>
+      <div class="tl-item accent">
+        <div class="tl-title">Приказ об утверждении тем (до 15.10.26) <span class="badge badge-accent" style="font-size:0.6rem; vertical-align:middle; margin-left:8px;">сейчас</span></div>
+        <div class="tl-desc">Обычно в последнюю декаду октября</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-title">Изменение темы — при необходимости (до апреля)</div>
+        <div class="tl-desc">Через заявление на кафедру; приказы об изменениях выходят в апреле.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-title">Наркоконтроль (до начала преддипломной практики)</div>
+        <div class="tl-desc">Предоставление ВКР на кафедру</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-title">Преддипломная практика (10.05 – 23.05.2027)</div>
+        <div class="tl-desc">Предоставление ВКР на кафедру</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-title">Государственная итоговая аттестация (24.05 – 04.07.2027)</div>
+        <div class="tl-desc">Защита ВКР — в этот период, расписание защит сообщит кафедра.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Найти свою тему-->
+  <div class="card">
+    <details>
+      <summary class="card-title" style="cursor: pointer; margin-bottom: 0;">
+        Найти свою тему
+      </summary>
+      <div style="margin-top: 16px;">
+        <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom: 20px;">
+          <input type="text" class="search-input" placeholder="Номер студенческого билета, например 122030" style="flex:1; min-width: 250px;">
+          <button class="btn">Найти</button>
+        </div>
+        
+        <p style="color:var(--text-m); font-size:0.85rem; margin-bottom: 16px;">
+          Темы публикуются с номером студенческого билета, без ФИО. На странице года — фильтр по научному руководителю.
+        </p>
+
+        <div class="card-title" style="font-size: 0.9rem; border-bottom: 1px solid var(--border); padding-bottom: 8px; margin-bottom: 8px;">Темы ВКР по годам</div>
+        
+        <div class="course-item" style="justify-content: space-between;">
+          <div><strong>2025–26</strong> <span style="color:var(--text-m); font-size: 0.85rem; margin-left: 12px;">173 бакалавриат · 70 магистратура · 72 тематик 1 года</span></div>
+          <span style="color:var(--primary);">→</span>
+        </div>
+        <div class="course-item" style="justify-content: space-between;">
+          <div><strong>2024–25</strong> <span style="color:var(--text-m); font-size: 0.85rem; margin-left: 12px;">105 бакалавриат · 62 магистратура · 80 тематик 1 года</span></div>
+          <span style="color:var(--primary);">→</span>
+        </div>
+        <div class="course-item" style="justify-content: space-between;">
+          <div><strong>2023–24</strong> <span style="color:var(--text-m); font-size: 0.85rem; margin-left: 12px;">91 бакалавриат · 52 магистратура · 85 тематик 1 года</span></div>
+          <span style="color:var(--primary);">→</span>
+        </div>
+      </div>
+    </details>
+  </div>
+
+  <!-- Документы к защите-->
+  <div class="card">
+    <details>
+      <summary class="card-title" style="cursor: pointer; margin-bottom: 0;">
+        Документы к защите
+      </summary>
+      <div style="margin-top: 20px;">
+        <div class="grid-2">
+          <!-- Левая колонка -->
+          <div>
+            <h4 style="font-size:0.9rem; color:var(--primary); text-transform:uppercase; margin-bottom:12px;">ВКР — подписанная и сшитая</h4>
+            <div class="course-item" style="padding: 10px 14px; margin-bottom: 8px;">
+              <span class="semester-tag" style="background:var(--bg); color:var(--text-m);">01</span>
+              <span style="flex:1; font-size:0.9rem;">Титульный лист</span>
+            </div>
+            <div class="course-item" style="padding: 10px 14px; margin-bottom: 8px;">
+              <span class="semester-tag" style="background:var(--bg); color:var(--text-m);">02</span>
+              <span style="flex:1; font-size:0.9rem;">Задание на ВКР</span>
+            </div>
+            <div class="course-item" style="padding: 10px 14px; margin-bottom: 8px;">
+              <span class="semester-tag" style="background:var(--bg); color:var(--text-m);">03</span>
+              <span style="flex:1; font-size:0.9rem;">Аннотация</span>
+            </div>
+            <div class="course-item" style="padding: 10px 14px; margin-bottom: 8px;">
+              <span class="semester-tag" style="background:var(--bg); color:var(--text-m);">04</span>
+              <span style="flex:1; font-size:0.9rem;">Пояснительная записка</span>
+            </div>
+            
+            <h4 style="font-size:0.9rem; color:var(--primary); text-transform:uppercase; margin-top: 20px; margin-bottom:12px;">Отдельно</h4>
+            <div class="course-item" style="padding: 10px 14px; margin-bottom: 8px;">
+              <span class="semester-tag" style="background:var(--bg); color:var(--text-m);">05</span>
+              <span style="flex:1; font-size:0.9rem;">Распечатка презентации <br><span style="font-size:0.8rem; color:var(--text-m); font-weight: 400;">в файлике, без прошивки и дырокола</span></span>
+            </div>
+          </div>
+          
+          <!-- Правая колонка -->
+          <div>
+            <h4 style="font-size:0.9rem; color:var(--primary); text-transform:uppercase; margin-bottom:12px;">В кармашке папки</h4>
+            <div class="course-item" style="padding: 10px 14px; margin-bottom: 8px;">
+              <span class="semester-tag" style="background:var(--bg); color:var(--text-m);">01</span>
+              <span style="flex:1; font-size:0.9rem;">Отзыв научного руководителя</span>
+            </div>
+            <div class="course-item" style="padding: 10px 14px; margin-bottom: 8px;">
+              <span class="semester-tag" style="background:var(--bg); color:var(--text-m);">02</span>
+              <span style="flex:1; font-size:0.9rem;">Вторая копия аннотации</span>
+            </div>
+            <div class="course-item" style="padding: 10px 14px; margin-bottom: 8px;">
+              <span class="semester-tag" style="background:var(--bg); color:var(--text-m);">03</span>
+              <span style="flex:1; font-size:0.9rem;">Рецензия на работу <span class="badge badge-accent" style="font-size: 0.65rem; margin-left:6px;">магистрам</span></span>
+            </div>
+            <div class="course-item" style="padding: 10px 14px; margin-bottom: 8px;">
+              <span class="semester-tag" style="background:var(--bg); color:var(--text-m);">04</span>
+              <span style="flex:1; font-size:0.9rem;">Отчёт о проверке на заимствования</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </details>
+  </div>
+
+  <!--Шаблоны -->
+  <div class="card">
+    <details>
+      <summary class="card-title" style="cursor: pointer; margin-bottom: 0;">
+        Шаблоны и оформление
+      </summary>
+      <div style="margin-top: 20px;">
+        <div class="course-item">
+          <span class="semester-tag" style="background:#c47bb8;">LaTeX</span>
+          <span style="flex:1;">Шаблон ВКР в формате LaTeX (репозиторий на GitHub)</span>
+          <span style="color:var(--text-m); font-size:0.85rem;">Перейти →</span>
+        </div>
+        <div class="course-item">
+          <span class="semester-tag">DOCX</span>
+          <span style="flex:1;">Задание на ВКР 2025</span>
+          <span style="color:var(--text-m); font-size:0.85rem;">53,8 КБ</span>
+        </div>
+        <div class="course-item">
+          <span class="semester-tag">DOCX</span>
+          <span style="flex:1;">Требования к оформлению ВКР (шаблон Word)</span>
+          <span style="color:var(--text-m); font-size:0.85rem;">182,5 КБ</span>
+        </div>
+
+        <div class="card-title" style="font-size: 0.9rem; border-top: 1px solid var(--border); padding-top: 16px; margin-top: 20px;">Положения</div>
+        
+        <div class="course-item" style="display: block; padding: 14px;">
+          <a href="#" style="display: block; font-weight: 600; font-size: 0.9rem; color: var(--primary); text-decoration: none; margin-bottom: 4px;">Положение о выпускной квалификационной работе</a>
+          <span style="font-size: 0.8rem; color: var(--text-m);">утверждено приказом № 177/1 от 30.03.2021</span>
+        </div>
+        <div class="course-item" style="display: block; padding: 14px;">
+          <a href="#" style="display: block; font-weight: 600; font-size: 0.9rem; color: var(--primary); text-decoration: none; margin-bottom: 4px;">Положение о научном докладе об основных результатах...</a>
+          <span style="font-size: 0.8rem; color: var(--text-m);">утверждено приказом № 303/1 от 18.04.2019</span>
+        </div>
+      </div>
+    </details>
+  </div>
+
+  <!-- Футер-->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-title">Контакты</div>
+        <p>127055, Москва,<br>Вадковский пер., 3А</p>
+        <p><a href="tel:+74999729486">+7 (499) 972-94-86</a></p>
+        <p><a href="mailto:itvs@list.ru">itvs@list.ru</a></p>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-title">Кафедра ИТиВС</div>
+        <p>Институт информационных<br>технологий МГТУ «СТАНКИН»</p>
+        <p style="margin-top: 12px; color: var(--text-m); font-size: 0.85rem;">© 2026 itvs-stankin.ru</p>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-title">Студентам</div>
+        <ul class="footer-links">
+          <li><a href="calendar.html">Расписание</a></li>
+          <li><a href="plans.html">Учебные планы</a></li>
+          <li><a href="vkr.html">ВКР</a></li>
+          <li><a href="practice.html">Практики</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</main>
+</body>
+</html>

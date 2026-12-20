@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Преподаватели и сотрудники</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="sidebar">
+  <h2>О кафедре</h2>
+  <a href="index.html">Общие сведения</a>
+  <a href="staff.html" class="active">Преподаватели и сотрудники</a>
+  <a href="history.html">История кафедры</a>
+  <a href="equipment.html">Техническое оснащение</a>
+  <h2>Учебная деятельность</h2>
+  <a href="calendar.html">Календарно-учебный график</a>
+  <a href="schedule.html">Расписание преподавателей</a>
+  <a href="plans.html">Учебные планы</a>
+  <a href="vkr.html">ВКР</a>
+  <a href="practice.html">Практики</a>
+  <a href="labs.html">Курсовые и лаб. работы</a>
+</nav>
+
+<main class="main">
+  <div class="header">
+    <h1>Преподаватели и сотрудники</h1>
+  </div>
+
+  <div class="card">
+    <input type="text" class="search-input" placeholder="Поиск по ФИО или должности...">
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-title">Волкова Галина Дмитриевна</div>
+      <p style="color:var(--text-m);">Профессор, д.т.н.</p>
+      <p style="font-size:0.85rem; margin-top:8px;">Заведующая кафедрой (2018–2023)</p>
+    </div>
+    <div class="card">
+      <div class="card-title">Новоселова Ольга Владимировна</div>
+      <p style="color:var(--text-m);">Доцент, к.т.н.</p>
+      <p style="font-size:0.85rem; margin-top:8px;">Заведующая кафедрой с сентября 2023</p>
+    </div>
+    <div class="card">
+      <div class="card-title">Гаврилов Андрей Геннадьевич</div>
+      <p style="color:var(--text-m);">Ответственный за компьютерные классы</p>
+      <p style="font-size:0.85rem; margin-top:8px;">Ауд. 240а, 313</p>
+    </div>
+    <div class="card">
+      <div class="card-title">Соломенцев Юрий Михайлович</div>
+      <p style="color:var(--text-m);">Член-корр. РАН, профессор</p>
+      <p style="font-size:0.85rem; margin-top:8px;">Основатель кафедры (1980)</p>
+    </div>
+  </div>
+
+
+  <!-- Футер-->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-title">Контакты</div>
+        <p>127055, Москва,<br>Вадковский пер., 3А</p>
+        <p><a href="tel:+74999729486">+7 (499) 972-94-86</a></p>
+        <p><a href="mailto:itvs@list.ru">itvs@list.ru</a></p>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-title">Кафедра ИТиВС</div>
+        <p>Институт информационных<br>технологий МГТУ «СТАНКИН»</p>
+        <p style="margin-top: 12px; color: var(--text-m); font-size: 0.85rem;">© 2026 itvs-stankin.ru</p>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-title">Студентам</div>
+        <ul class="footer-links">
+          <li><a href="calendar.html">Расписание</a></li>
+          <li><a href="plans.html">Учебные планы</a></li>
+          <li><a href="vkr.html">ВКР</a></li>
+          <li><a href="practice.html">Практики</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</main>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    
+    const searchInput = document.querySelector('.search-input');
+    
+   
+   
+
+    const teacherCards = document.querySelectorAll('.card'); 
+
+    if (searchInput) {
+      searchInput.addEventListener('input', function() {
+        const query = this.value.toLowerCase().trim();
+
+        teacherCards.forEach(card => {
+        
+          if (card.contains(searchInput)) return; 
+
+          const text = card.textContent.toLowerCase();
+          
+          if (text.includes(query)) {
+            card.style.display = 'block'; 
+          } else {
+            card.style.display = 'none'; 
+          }
+        });
+      });
+    }
+  });
+</script>
+</body>
+</html>
